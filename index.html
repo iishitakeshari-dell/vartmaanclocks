@@ -1,0 +1,356 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vartmaan Clocks | Samay ka chotasa tukda</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+<script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+               <img src="images\ishita.png"
+                     alt="Vartmaan Clocks">
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#about">Our Story</a></li>
+                <li class="products-dropdown">
+
+    <a href="products.html">
+        Products <span class="dropdown-arrow">⌄</span>
+    </a>
+
+    <ul class="products-dropdown-menu">
+
+        <li><a href="products.html#luxury-statement">LUXURY & STATEMENT WALL</a></li>
+
+        <li><a href="products.html#modern-minimalist">MODERN MINIMALIST & WOODEN</a></li>
+
+        <li><a href="products.html#dark-neon">DARK, NEON & NIGHT GLOW</a></li>
+
+        <li><a href="products.html#everyday-classics">CLEAN & EVERYDAY CLASSICS</a></li>
+
+        <li><a href="products.html#decorative-motifs">DECORATIVE & FANCY MOTIFS</a></li>
+
+        <li><a href="products.html#kids-corner">KIDS' CORNER</a></li>
+
+        <li><a href="products.html#spiritual-giftables">SPIRITUAL & GIFTABLES</a></li>
+
+        <li><a href="products.html#digital-electronics">DIGITAL & ELECTRONICS</a></li>
+
+    </ul>
+
+</li>
+                <li><a href="behind.html">Behind the Scenes</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">9+ वर्षों का विश्वास और गुणवत्ता</p>
+
+                <h1>
+                    Every Second<br>
+                    Has a Story.
+                </h1>
+
+                <p class="hero-description">
+                    From a fascination with timepieces to a passion
+                    for manufacturing and customisation, discover the world of
+                    VARTMAAN CLOCKS.
+                </p>
+
+                <a href="products.html" class="hero-button">
+                    Explore Our Collection
+                </a>
+
+            </div>
+
+
+            <!-- AESTHETIC WALL CLOCK -->
+
+            <div class="clock-area">
+
+                <div class="wall-clock">
+
+                    <div class="clock-face">
+
+                        <span class="number number-12">12</span>
+                        <span class="number number-1">1</span>
+                        <span class="number number-2">2</span>
+                        <span class="number number-3">3</span>
+                        <span class="number number-4">4</span>
+                        <span class="number number-5">5</span>
+                        <span class="number number-6">6</span>
+                        <span class="number number-7">7</span>
+                        <span class="number number-8">8</span>
+                        <span class="number number-9">9</span>
+                        <span class="number number-10">10</span>
+                        <span class="number number-11">11</span>
+
+                        <div class="hand hour-hand"></div>
+                        <div class="hand minute-hand"></div>
+                        <div class="hand second-hand"></div>
+
+                        <div class="clock-pin"></div>
+
+                        <div class="clock-brand">
+                            VARTMAAN CLOCKS
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <p class="clock-caption">
+                    THE PRESENT MOMENT
+                </p>
+
+                <div class="digital-time" id="digital-time">
+                    00:00:00
+                </div>
+
+                <p class="clock-date" id="current-date"></p>
+
+                <p class="timezone">INDIAN STANDARD TIME · IST</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- OUR STORY -->
+
+        <section class="story" id="about">
+
+            <div class="story-heading">
+                <p class="eyebrow">THE STORY BEHIND THE BRAND</p>
+
+                <h2>
+                    A Childhood Fascination.<br>
+                    A Manufacturing Journey.
+                </h2>
+            </div>
+
+            <div class="story-content">
+
+                <p>
+                    What began as a childhood fascination with watches
+                    and clocks gradually grew into a manufacturing
+                    business. Brothers <strong>Mukesh Keasri</strong>
+                    and <strong>Vinay Keasri</strong>, who grew up
+                    around their father's watch and clock trading
+                    business, were fascinated by timepieces from an
+                    early age. As children, they would assemble
+                    wristwatch components and compete to see who
+                    could do it better.
+                </p>
+
+                <p>
+                    After gaining experience in their father's
+                    business, the brothers took their passion a step
+                    further. In <strong>2017</strong>, they established
+                    their own factory and began manufacturing
+                    <strong>Vartmaan Clocks</strong>.
+                </p>
+
+                <p>
+                    Today, alongside its clock collections, Vartmaan
+                    also manufactures customised clocks carrying
+                    other businesses' brand logos for corporate
+                    gifting, promotional schemes and other business
+                    requirements. A journey shaped by time, experience
+                    and a continuing commitment to quality.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+
+<section class="distribution-section" id="distribution">
+
+    <div class="distribution-heading">
+        <p>OUR REACH</p>
+        <h2>Our Distribution Network</h2>
+        <span>Connecting businesses across 19 cities in India.</span>
+    </div>
+
+    <div class="city-network">
+
+        <span class="city-box">Meerut</span>
+        <span class="city-box">Agra</span>
+        <span class="city-box">Bareilly</span>
+        <span class="city-box">Shahjahanpur</span>
+        <span class="city-box">Lucknow</span>
+        <span class="city-box">Prayagraj</span>
+        <span class="city-box">Varanasi</span>
+        <span class="city-box">Gorakhpur</span>
+        <span class="city-box">Patna</span>
+        <span class="city-box">Raipur</span>
+        <span class="city-box">Ranchi</span>
+        <span class="city-box">Tatanagar</span>
+        <span class="city-box">Kolkata</span>
+        <span class="city-box">Asansol</span>
+        <span class="city-box">Hisar</span>
+        <span class="city-box">Kurukshetra</span>
+        <span class="city-box">Amritsar</span>
+        <span class="city-box">Satna</span>
+        <span class="city-box">Bhopal</span>
+
+    </div>
+
+</section>
+
+
+
+
+
+        <!-- PERMANENT HIGHLIGHTS STRIP -->
+
+        <section class="highlights">
+
+            <div class="highlight-item">
+                <span class="highlight-number">2017</span>
+                <span class="highlight-label">Established</span>
+            </div>
+
+            <div class="highlight-item">
+                <span class="highlight-number">9+</span>
+                <span class="highlight-label">Years of Experience</span>
+            </div>
+
+            <div class="highlight-item">
+                <span class="highlight-number">4,000</span>
+                <span class="highlight-label">Typical Daily Production</span>
+            </div>
+
+            <div class="highlight-item">
+                <span class="highlight-number">B2B</span>
+                <span class="highlight-label">Custom Branding Solutions</span>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER AND CONTACT INFORMATION -->
+
+    <footer id="contact">
+
+        <div class="footer-content">
+
+            <div class="footer-brand-section">
+
+                <div class="footer-brand">
+                    VARTMAAN CLOCKS
+                </div>
+
+                <p class="footer-tagline">
+                    'समय' का छोटासा टुकड़ा
+                </p>
+
+                <p class="footer-description">
+                    Timepieces shaped by experience,
+                    craftsmanship and a passion for manufacturing.
+                </p>
+
+            </div>
+
+
+            <div class="footer-contact">
+
+                <h3>Get in Touch</h3>
+
+                <p>
+                    <span>Phone:</span>
+                    <a href="tel:+918423454749">
+                        +91 84234 54749
+                    </a>
+                </p>
+
+                <p>
+                    <span>Facebook:</span>
+                    <a href="https://www.facebook.com/VartmaanWorld"
+                       target="_blank" rel="noopener noreferrer">
+                        @VartmaanWorld
+                    </a>
+                </p>
+
+                <p>
+                    <span>Instagram:</span>
+                    <a href="https://www.instagram.com/vartmaan.clock/"
+                       target="_blank" rel="noopener noreferrer">
+                        @vartmaan.clock
+                    </a>
+                </p>
+
+            </div>
+    <div class="quick-links">
+    <a href="index.html" class="quick-link">Home</a>
+    <a href="products.html" class="quick-link">Products</a>
+    <a href="behind.html" class="quick-link">Behind the Scenes</a>
+    <a href="contact.html" class="quick-link">Contact Us</a>
+</div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 Vartmaan Clocks. All Rights Reserved.
+            </p>
+
+            <p>
+                Manufactured by Pahar Plastic Industries Private Limited
+            </p>
+
+        </div>
+
+    </footer>
+</div>
+
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<!-- Distribution Map Script -->
+<script>
+    // PASTE THE COMPLETE MAP INITIALISATION JAVASCRIPT HERE
+</script>
+
+</body>
+</html>
+</body>
+</html>
